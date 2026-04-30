@@ -18,6 +18,9 @@ public class practice {
        String str= com.getMeAPen();
        System.out.println(str);
 
+       for(int i=0;i<=5;i++){
+        System.out.println((int)Math.random()*10);
+       }
 
     }
     
